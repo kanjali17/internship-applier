@@ -64,3 +64,4 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+- Ashby location typeahead (2026-11-28): typing "Austin, TX" and clicking the first visible option picked "Justin, Texas". The true top match is highlighted white with invisible text; type "Austin, Tex", confirm via `[role=option][aria-selected=true]`, then press Enter.
