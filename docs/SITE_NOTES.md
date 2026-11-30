@@ -64,3 +64,11 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+
+### Learned in use (2026-11-29)
+- Workday dropdowns: after clicking the button, typing the option text ("Yes", "No", "San Francisco") and pressing Enter selects it reliably; coordinate clicks on the list are error-prone because the page shifts.
+- Workday text fields often drop the first keystrokes after a scroll_to; re-read values and retype by coordinates.
+- Workday LinkedIn field (HPE, Salesforce) rejects https://linkedin.com/in/...; use https://www.linkedin.com/in/<handle> without a trailing slash.
+- TikTok careers: max 2 applications per intern cycle; the saved profile carries over between applications; decline the "parse resume and overwrite" prompt to keep saved fields.
+- BambooHR (Sedaro) shows a reCAPTCHA checkbox before Submit; hand it to the applicant.
+- Pinpoint (Impulse Space) requires a "store your personal data for future jobs" checkbox to submit.
