@@ -64,3 +64,10 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+
+### SmartRecruiters Easy Apply (`jobs.smartrecruiters.com/oneclick-ui/...`) (2026-12-05)
+- The form lives in shadow DOM: find/read_page can't see inputs and JS value setters throw "Illegal invocation". Type into fields physically by coordinates.
+- Resume upload: in JS, locate `#spl-dropzone-file-input-1` (the lower "Resume" section, not the Easy Apply parser), give it an aria-label, append it to `document.body`, upload with file_upload via its new ref, then put it back. The file shows in the Resume section.
+- Skip the top Easy Apply dropzone: it parses the resume into Experience entries.
+- Page 2 "Preliminary questions": State is an abbreviation typeahead (type "TX"); gender/race/U.S.-person are click-to-open lists; radios are custom and don't read back via JS, so verify by screenshot.
+- Greenhouse Moloco boards have a required School typeahead not listed in the API questions; "University of Texas - Austin" matches.
