@@ -64,3 +64,14 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+- 2026-12-10 Greenhouse: answering "Are you Hispanic/Latino?" = No reveals a conditional
+  "Please identify your race" dropdown. Fill it too, then read every dropdown back.
+- 2026-12-10 Greenhouse: the "Country*" next to Phone is the phone country-code picker (shows "+1").
+  Setting text fields by script can clear it; reselect "United States +1" and retype the phone.
+- 2026-12-10 Greenhouse: "Location (City)" suggestions appear only after typing a bare city
+  ("Austin"), not "Austin, TX". Wait about 3 seconds, then click the "Austin, Texas, United States" option.
+- 2026-12-10 Waymo careers pages wrap Greenhouse (`gh_jid`). Its form adds an education block, Alphabet
+  employment, export license and work-authorization questions. The resolver answered "Do you require
+  work authorization?" and "Would you require an export license?" with Yes for a US citizen. Check
+  these by hand until the resolver is fixed. The board API is not reachable by fetch from a Greenhouse
+  page (CORS), so open it in the tab instead.
