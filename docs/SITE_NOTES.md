@@ -64,3 +64,6 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+- Greenhouse (2026-12-12): after `scrollIntoView` the Chrome screenshot frame and JS viewport coordinates can disagree, so
+  typed text lands in the wrong field. Take a screenshot and click the dropdown by its on-screen coordinates instead,
+  then read back every `[class*=single-value]` and text value before submitting.
