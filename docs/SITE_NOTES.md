@@ -64,3 +64,5 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+- 2026-12-12 Greenhouse (Waymo embed): react-select inputs' own rects don't match the visible box, so clicking a fixed coordinate after scrollIntoView mis-targets. Take a screenshot and click the box itself. Waymo's form also asks Country, Location (City) and Education beyond the API question list.
+- 2026-12-12 Resolver bug: answered "Yes" to Waymo's "Do you require work authorization?" (it read authorized_us=true) and "Yes" to "Would you require an export license?". Both must be "No" for her. Check auth/export answers by hand until fixed.
