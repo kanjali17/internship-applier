@@ -27,8 +27,10 @@ discover -> check duplicates -> read posting -> read live form -> packet (answer
 ```
 
 1. **Discover.** `python3 autopilot.py discover`. Work the queue top down (newest, best-fit first).
-   Skip rows marked DUP. Rows with `site = needs_account` go to the applicant: they create the
-   account; you never do.
+   Skip rows marked DUP. Rows with `site = needs_account` go to the applicant or their Grok agent:
+   one of them creates the account; you never do. List them in the report's Grok handoff block
+   (step 10). Once the account exists and Chrome is signed in to it, apply as usual. If the site
+   asks you to sign in, stop and log "Needs answer: sign in to <site>".
 2. **Check duplicates** before opening any form: URL without tracking parameters, the ATS job ID,
    and company + normalized title + term against the tracker. Respect `[caps]` in preferences.
    A row left "In progress" by a crashed run may already be submitted: check the confirmation
@@ -69,6 +71,11 @@ discover -> check duplicates -> read posting -> read live form -> packet (answer
    (`[tracker].google_sheet_url`), update it too and verify the row.
 10. **Report.** Tell the applicant what was submitted, what's waiting on them (answers to approve,
     questions, accounts to create), and what was skipped and why.
+    End with a **Grok handoff** block the applicant can paste into Grok as is: a code block with
+    one line per account to create (best priority-track roles first, at most 5, one line per
+    company even if it has several roles), in the form
+    `<Company> | <ATS> | <careers sign-up URL> | roles: <role 1>; <role 2>`. Omit the block when
+    there are none.
 
 ## Stop and hand it to the applicant
 

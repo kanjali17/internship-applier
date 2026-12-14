@@ -45,8 +45,9 @@ registered by the page's code.
   December 2027"). SMS consent: No.
 
 ## Workday, iCIMS, Taleo, SuccessFactors, Oracle
-- Each company needs its own account, which accepts that site's terms. **The applicant creates
-  the account and signs in**; Claude can continue from there.
+- Each company needs its own account, which accepts that site's terms. **The applicant (or their
+  Grok agent) creates the account and signs in**; Claude can continue from there. Claude lists
+  these in the report's Grok handoff block.
 - Workday: choose "Apply Manually". Pages: My Information, My Experience, Application Questions,
   Voluntary Disclosures, Self Identify, Review. Check for red error banners after each page.
 
