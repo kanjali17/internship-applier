@@ -65,3 +65,8 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+
+### Learned in use (2026-12-18)
+- Greenhouse phone Country (intl-tel) dropdown: on some boards it clears itself after other react-selects are set, leaving stale `country-error`/`phone-error` labels. Re-select "United States +1" just before submit; the stale labels don't block submission once the value is set.
+- Oscar: `job-boards.greenhouse.io/oscar/jobs/<id>` redirects to oscarhealth.com; use the embed URL `job-boards.greenhouse.io/embed/job_app?for=oscar&token=<id>`.
+- Handshake (Ashby): required "Data Consent" (contact for up to 24 months) has a "No, I do not agree" option; declining it still submits.
