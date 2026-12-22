@@ -65,3 +65,4 @@ registered by the page's code.
 
 ## Learned in use
 (Claude appends new quirks here after each session.)
+- 2026-12-22: Greenhouse embed form for Arcesium had live-only required fields not in the API (Country phone-code select, Location (City) typeahead). The privacy-notice select shows one option "Acknowledge/Confirm". javascript_tool string results are cut at 1,000 characters, so return arrays of short chunks.
